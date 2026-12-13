@@ -1,24 +1,24 @@
-# Telegram Notifications Channel for Laravel
+#拉威尔电报通知通道
 
-[![Join PHP Chat][ico-phpchat]][link-phpchat]
-[![Chat on Telegram][ico-telegram]][link-telegram]
-[![Latest Version on Packagist][ico-version]][link-packagist]
-[![Software License][ico-license]](LICENSE.md)
-[![Total Downloads][ico-downloads]][link-packagist]
+[![加入PHP聊天][ico-phchat]][link-phpchat]
+[![在电报上聊天][ICO-电报]][link-电报]
+[![Packagist上的最新版本][ico-version]][link-packagist]
+[![软件许可证][ico-license]](LICENSE.md)
+[![下载总数][ico-downloads]][link-packagist]
 
-This package makes it easy to send Telegram notifications from Laravel via the [Telegram Bot API](https://core.telegram.org/bots).
+此软件包使从Laravel通过[电报机器人 API](https://core.telegram.org/bots).
 
-## Contents
+##内容
 
-- [Installation](#installation)
-  - [Setting up your Telegram Bot](#setting-up-your-telegram-bot)
-  - [Retrieving Chat ID](#retrieving-chat-id)
-  - [Proxy or Bridge Support](#proxy-or-bridge-support)
-- [Usage](#usage)
-  - [Text Notification](#text-notification)
-  - [Send with Keyboard](#send-with-keyboard)
-  - [Send a Dice](#send-a-dice)
-  - [Send a Poll](#send-a-poll)
+- [安装](#installation)
+  - [设置电报机器人](#set-up-your-telegram-bot)
+  - [正在检索聊天ID](#retrieve-chat-id)
+  - [代理或网桥支持](#proxy-or-bridge-support)
+- [使用](#usage)
+  - [文本通知](#text-notification)
+  - [使用键盘发送](#随键盘发送)
+  - [发送骰子](#send-a-dice)
+  - [发送投票](#send-a-poll)
   - [Send a Rich Message](#send-a-rich-message)
     - [Streaming Drafts](#streaming-drafts)
   - [Attach a Contact](#attach-a-contact)
